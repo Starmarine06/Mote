@@ -1,0 +1,5 @@
+target/
+asm-v1/build/
+packaging/Assets/
+__pycache__/
+*.pyc
