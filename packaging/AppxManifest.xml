@@ -5,9 +5,9 @@
          xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
          xmlns:desktop6="http://schemas.microsoft.com/appx/manifest/desktop/windows10/6"
          IgnorableNamespaces="uap rescap desktop6">
-  <Identity Name="Starmarine06.Mote" Publisher="CN=062E474A-3779-4DE6-95FB-7030E994447E" Version="1.0.0.0" ProcessorArchitecture="x64"/>
+  <Identity Name="Starmarine06.MoteTaskManager" Publisher="CN=062E474A-3779-4DE6-95FB-7030E994447E" Version="1.0.0.0" ProcessorArchitecture="x64"/>
   <Properties>
-    <DisplayName>Mote</DisplayName>
+    <DisplayName>Mote Task Manager</DisplayName>
     <PublisherDisplayName>Starmarine06</PublisherDisplayName>
     <Logo>Assets\StoreLogo.png</Logo>
     <!-- Startup apps must be switched in the real registry, not a private copy. -->
@@ -21,7 +21,7 @@
   </Resources>
   <Applications>
     <Application Id="Mote" Executable="mote.exe" EntryPoint="Windows.FullTrustApplication">
-      <uap:VisualElements DisplayName="Mote" Description="A light task manager." BackgroundColor="transparent"
+      <uap:VisualElements DisplayName="Mote Task Manager" Description="A light task manager." BackgroundColor="transparent"
                           Square150x150Logo="Assets\Square150x150Logo.png" Square44x44Logo="Assets\Square44x44Logo.png"/>
     </Application>
   </Applications>

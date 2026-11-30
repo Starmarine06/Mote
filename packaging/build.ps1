@@ -12,7 +12,7 @@ if ($LASTEXITCODE) { throw 'could not draw the logos' }
 $layout = "$root\target\msix\layout"
 if (Test-Path $layout) { Remove-Item $layout -Recurse -Force }
 New-Item -ItemType Directory -Force "$layout\Assets" | Out-Null
-Copy-Item target\release\mote.exe, packaging\AppxManifest.xml $layout
+Copy-Item target\release\mote.exe, packaging\AppxManifest.xml, THIRD-PARTY-NOTICES.md $layout
 Copy-Item packaging\Assets\Square*.png, packaging\Assets\StoreLogo.png "$layout\Assets"
 
 $tool = Get-ChildItem 'C:\Program Files (x86)\Windows Kits\10\bin\*\x64\makeappx.exe' | Sort-Object FullName | Select-Object -Last 1

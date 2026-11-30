@@ -1,7 +1,12 @@
 # Store listing
 
 ## Name
-Mote
+Mote Task Manager
+
+## Links
+- Privacy: https://github.com/Starmarine06/Mote/blob/main/PRIVACY.md
+- Support: https://github.com/Starmarine06/Mote/blob/main/SUPPORT.md
+- Website: https://github.com/Starmarine06/Mote
 
 ## Short description
 A task manager that stays out of the way. About 3 MB of private memory.
